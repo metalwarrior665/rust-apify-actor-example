@@ -1,0 +1,13 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Actor in Rust Example output",
+    "description": "The Actor downloads the page at the input `url` with a single HTTP GET request and saves the raw response body (the page HTML) to the default key-value store. It does not write anything to the dataset.",
+    "properties": {
+        "html": {
+            "type": "string",
+            "title": "Page HTML",
+            "description": "The `OUTPUT` record in the default key-value store: the raw HTML (response body as text) of the page at the input `url`, stored with content type `text/html`. No parsing or extraction is done.",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+        }
+    }
+}
